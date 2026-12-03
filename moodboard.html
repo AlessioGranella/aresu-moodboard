@@ -10,12 +10,9 @@
   1. Copia l'immagine in questa cartella (Moodboard shooting/).
   2. Aggiungi una riga in REFERENCE (in fondo al file): nome file, famiglia, nota.
   3. Per una famiglia nuova, aggiungila in FAMIGLIE con titolo e descrizione.
-  Token e font: design system Aresu (../design-system/). Loew è commerciale: resta in locale (.gitignore); online i titoli vanno in Montserrat.
+  Token e font: design system Aresu (../design-system/). Titoli in Montserrat (regola di base, al posto di Loew).
 -->
 <style>
-  @font-face { font-family: 'Loew'; font-weight: 300; src: url('font/Loew-Light.otf') format('opentype'); }
-  @font-face { font-family: 'Loew'; font-weight: 700; src: url('font/Loew-Bold.otf') format('opentype'); }
-  @font-face { font-family: 'Loew'; font-weight: 900; src: url('font/Loew-Black.otf') format('opentype'); }
   @font-face { font-family: 'Montserrat'; font-weight: 100 900; font-display: swap; src: url('font/Montserrat.ttf') format('truetype'); }
   @font-face { font-family: 'Questrial'; font-weight: 400; src: url('font/Questrial-Regular.ttf') format('truetype'); }
 
@@ -34,7 +31,7 @@
     --ar-on-dark-muted: color-mix(in srgb, var(--ar-panna) 75%, transparent);
     --ar-border: color-mix(in srgb, var(--ar-sabbia) 80%, var(--ar-cacao));
 
-    --ar-font-titoli: 'Loew', 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+    --ar-font-titoli: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
     --ar-font-testo: 'Questrial', 'Helvetica Neue', Arial, sans-serif;
     --ar-fs-h1: clamp(2.25rem, 3vw + 1rem, 3.5rem);
     --ar-fs-h2: clamp(1.75rem, 2vw + 1rem, 2.5rem);
